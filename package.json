@@ -1,5 +1,5 @@
 {
-  "name": "@gongrzhe/server-json-mcp",
+  "name": "@iflow-mcp/server-json-mcp",
   "version": "1.0.3",
   "type": "module",
   "main": "build/index.js",
